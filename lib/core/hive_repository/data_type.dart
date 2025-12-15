@@ -1,0 +1,9 @@
+enum DataType {
+  INT,
+  STRING,
+  BOOL,
+  DOUBLE,
+  LISTSTRING,
+  MAP,
+  CUSTOM_OBJECT,
+}
